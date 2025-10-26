@@ -1,0 +1,9 @@
+__pycache__/
+.vscode/
+*.zip
+*.mp4
+*.pyc
+*.pyo 
+*.log 
+Thumbs.db 
+Desktop.ini 
