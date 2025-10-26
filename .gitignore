@@ -1,7 +1,0 @@
-.vscode/ 
-__pycache__/ 
-*.pyc 
-*.pyo 
-*.log 
-Thumbs.db 
-Desktop.ini 
